@@ -1,0 +1,88 @@
+.principal{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 20px;     
+    box-shadow: 0 15px 35px rgba(0,0,0,0.5); 
+    width: 100%;
+    max-width: 450px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    width: 570px;         
+    margin: 0 auto;       
+    min-height: 470px;
+}
+
+.title-url{
+    font-size: 50px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.div-form{
+    margin-top: -35px;
+}
+
+.subtitle-url{
+    /* font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif; */
+    text-align: center;
+    font-size: 2rem; /* Tamanho mais equilibrado */
+    margin-bottom: 30px;
+    color: #333;
+    letter-spacing: -1px; /* Dá um ar mais moderno */
+}
+
+.card-input{
+    font-size: 30px;
+    margin-top: 70px;
+}
+
+.input-url{
+    /* width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    outline: none; */
+    width: 100%;       /* Ocupa a largura total disponível */
+    padding: 15px;     /* Mais espaço interno para o texto respirar */
+    font-size: 1rem;
+    border: 1px solid #e2e8f0;
+    background-color: #f8fafc;
+    transition: border 0.3s ease;
+}
+
+.btn-enviar-input{    
+    background-color: #4f46e5; 
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.card-response-url{
+    font-size: 30px;
+    margin-top: 40px;   
+}
+
+.input-response-url{
+    width: 100%;      
+    padding: 15px;    
+    font-size: 1rem;
+    border: 1px solid #e2e8f0;
+    background-color: #f8fafc;
+    transition: border 0.3s ease;
+}
+
+.btn-response-input-copiar{
+    background-color: #4f46e5; 
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
